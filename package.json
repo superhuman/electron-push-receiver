@@ -1,6 +1,6 @@
 {
   "name": "@superhuman/electron-push-receiver",
-  "version": "2.1.12",
+  "version": "2.1.13",
   "description": "A module to receive FCM notifications in electron",
   "main": "src/index.js",
   "repository": "https://github.com/superhuman/electron-push-receiver",
@@ -8,7 +8,7 @@
   "license": "MIT",
   "types": "src/electron-push-receiver.d.ts",
   "dependencies": {
-    "@superhuman/push-receiver": "2.1.8",
+    "@superhuman/push-receiver": "2.1.9",
     "electron-config": "^1.0.0"
   },
   "devDependencies": {
